@@ -1,0 +1,15 @@
+# Postgres for local development. The API itself runs with uvicorn on the host.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: redline
+      POSTGRES_PASSWORD: redline
+      POSTGRES_DB: redline
+    ports:
+      - "5432:5432"
+    volumes:
+      - redline-pgdata:/var/lib/postgresql/data
+
+volumes:
+  redline-pgdata:
