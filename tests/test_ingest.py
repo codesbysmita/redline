@@ -75,3 +75,48 @@ def test_reuploading_an_older_version_is_a_duplicate_not_a_new_version(
     assert stale.status_code == 409
     assert stale.json()["version_number"] == 1
     assert len(client.get(f"/notices/{notice_id}/versions").json()) == 2
+
+
+def test_screenshot_upload_records_ocr_provenance(
+    client: TestClient, notice_id: int, tmp_path
+) -> None:
+    from tests.test_ocr import write_png
+
+    png = write_png(
+        tmp_path,
+        [
+            "ITER SIKSHYA O ANUSANDHAN",
+            "Notice regarding suspension of classes",
+            "Classes are suspended on 08 October 2026.",
+        ],
+    )
+    response = upload(client, notice_id, png, filename="capture.png")
+    assert response.status_code == 201, response.text
+    body = response.json()
+
+    assert body["text_source"] == "ocr"
+    assert body["capture"] == "full"
+    assert body["page_count"] == 1
+    assert body["block_count"] > 0
+    assert 0.0 < body["ocr_mean_confidence"] <= 1.0
+    assert body["sha256"] == hashlib.sha256(png).hexdigest()
+
+
+def test_partial_capture_is_flagged_in_the_diff(
+    client: TestClient, notice_id: int, tmp_path
+) -> None:
+    from tests.test_ocr import write_png
+
+    whole = write_png(tmp_path, ["Classes are suspended on 08 October 2026."], "whole.png")
+    crop = write_png(tmp_path, ["suspended on 08 October 2026."], "crop.png")
+
+    first = upload(client, notice_id, whole, filename="whole.png")
+    second = client.post(
+        f"/notices/{notice_id}/versions?capture=partial",
+        files={"file": ("crop.png", crop, "image/png")},
+    )
+    assert first.status_code == 201 and second.status_code == 201, second.text
+
+    diff = client.get(f"/notices/{notice_id}/diff?from_version=1&to_version=2").json()
+    assert diff["partial_capture"] is True
+    assert "partial capture" in diff["note"]

@@ -77,8 +77,29 @@ app/extract.py   deterministic block extraction from a PDF
 app/diff.py      deterministic block diff
 app/main.py      the HTTP API
 app/corpus.py    notice discovery, and the provenance manifest for the corpus
+app/ocr.py       text from a screenshot, with the confidence that came with it
+app/captures.py  the screenshot corpus: images, hashes, refs, dates
 tests/           ingest and diff tests, with PDFs generated per test
 ```
+
+## Screenshots are the real channel
+
+The notices that reach students are forwarded screenshots, often cropped to the
+paragraph that mattered, and the college's own PDFs sit behind Box share links
+that are view-only: the direct-download endpoint answers 403, the share page has
+no download control, and the preview's page images are not retrievable either.
+So an image is a first-class version here, not a fallback.
+
+Upload a screenshot and the version records `text_source: ocr`, the OCR engine
+and its mean confidence, and whether the capture is `full` or `partial`. The diff
+does not change: OCR supplies blocks exactly as PyMuPDF does for a PDF, and the
+comparison stays arithmetic. What does change is honesty about edges: when either
+side is a partial capture the diff says so, because a paragraph missing from the
+top of a crop is cropping, not a change in the notice.
+
+`corpus/captures.json` is the twelve screenshots this is built against, with each
+image's sha256, its OCR text and confidence, and its ref and date where the
+notice prints them.
 
 ## The corpus
 

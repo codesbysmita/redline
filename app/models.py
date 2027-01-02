@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 
 from sqlalchemy import (
     DateTime,
+    Float,
     ForeignKey,
     Integer,
     String,
@@ -65,6 +66,13 @@ class DocumentVersion(Base):
     content_type: Mapped[str | None] = mapped_column(String(200))
     byte_size: Mapped[int] = mapped_column(Integer, nullable=False)
     page_count: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    # Where the text came from: a PDF's own text layer, or OCR over an image.
+    # A screenshot has no text layer, so its confidence is recorded with it.
+    text_source: Mapped[str] = mapped_column(String(16), nullable=False, default="pdf")
+    ocr_mean_confidence: Mapped[float | None] = mapped_column(Float)
+    # "full" for a whole notice, "partial" for a cropped capture. A partial
+    # capture must never be diffed as if it were the whole document.
+    capture: Mapped[str] = mapped_column(String(16), nullable=False, default="full")
     storage_path: Mapped[str] = mapped_column(String(500), nullable=False)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=utcnow, nullable=False

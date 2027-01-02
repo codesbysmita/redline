@@ -24,6 +24,9 @@ class VersionOut(BaseModel):
     byte_size: int
     page_count: int
     block_count: int
+    text_source: str = "pdf"
+    ocr_mean_confidence: float | None = None
+    capture: str = "full"
     created_at: datetime
 
 
@@ -65,4 +68,6 @@ class DiffOut(BaseModel):
     added: int
     removed: int
     changed: int
+    partial_capture: bool = False
+    note: str | None = None
     changes: list[ChangeOut]

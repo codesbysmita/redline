@@ -1,0 +1,155 @@
+{
+  "source": "screenshots of ITER notices forwarded to students",
+  "generated_at": "2027-01-02T05:47:04+00:00",
+  "capture_count": 12,
+  "capture_kinds": {
+    "full": 7,
+    "partial": 5
+  },
+  "captures": [
+    {
+      "image": "image-1870f5a9.jpg",
+      "sha256": "e815520a4c33e74fd144a840dc94b712a29ad2a14b3cb65e5034c23b53545294",
+      "byte_size": 123808,
+      "capture": "full",
+      "ref": "ITER/2026/3875",
+      "date": "2026-09-30",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9464,
+      "line_count": 19,
+      "text": "11:05\n@ 5G+\n79%\nSOA -ITER - 2...\nsoadu.app.box.com\nRef:ITER/2026/3875\nDate:30/09/2026\nITER|SIKSHA‘O'ANUSANDHAN\nA Deemed tobeUniversityre-accreditedwithA++'gradebyNAAC\nNOTICEREGARDINGCOMMENCEMENTOFCLASSESFOR\nNON-PROMOTIONALANDLATEPROMOTEDSTUDENTS\nClassesforB.Tech.,BCA,andMCA Non-PromotionalandLatePromoted\nstudentswillcommencefrom5thOctober2026.Furtherdetailsregardingthe\nconductionofclasseswill beprovidedshortly.\n3010918026\nADDL.DEAN\n(ACADEMICS)\nITER,SIKSHAOANUSANDHAN\nDeemtobeUnvershy.Oduna"
+    },
+    {
+      "image": "image-2d745d2c.jpg",
+      "sha256": "a7ad40731490193645dd84a87d20ef87ad2a2b575ef905528e83ffb47f95acc9",
+      "byte_size": 90312,
+      "capture": "partial",
+      "ref": null,
+      "date": null,
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9803,
+      "line_count": 29,
+      "text": "NOTICEREGARDINGSHIFTINGOFAFFECTEDPORTIONOF\nMID-SEMESTEREXAMINATION\nProgram\nPreviousDate&Time\nRevisedDate&Time\nB.Tech.,BCA,MCA&M.Tech.\n28.10.2026(Wednesday)\n05.11.2026(Thursday)\n1stSemester\n9.00AM-11.00AM\n9.00AM-11.00AM\n27.10.2026(Tuesday)\n05.11.2026（Thursday)\n12.00NOON-2.00PM\n12.00NOON-2.00PM\nB.Tech.&BCA5thSemester\n28.10.2026(Wednesday)\n06.11.2026 (Friday)\n12.00NOON-2.00PM\n9.00AM-11.00AM\n27.10.2026(Tuesday)\n05.11.2026(Thursday)\n3.00PM-5.00PM\n3.00PM-5.00PM\nB.Tech.7Semester\n28.10.2026(Wednesday)\n06.11.2026 (Friday)\n3.00PM-5.00PM\n12.00NOON-2.00PM"
+    },
+    {
+      "image": "image-525e260a.jpg",
+      "sha256": "f4a2726b9da4748461d1626c5f47988afa2e0de03725a69086898746283c3540",
+      "byte_size": 99810,
+      "capture": "full",
+      "ref": null,
+      "date": "2026-11-20",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9052,
+      "line_count": 17,
+      "text": "11:04\n@5G+\n79%\nNOTICE 2O-11...\nsoadu.app.box.com\nITER|SIKSHA‘O'ANUSANDHAN\nNoticeregardingresumptionofregularclasses\nDate:20/11/2026\nRegularClassesforB.Tech.,BCA,MCA,M.Sc.andM.Tech studentswill resume asnormal\nfrom21stNovember2026in accordancewith theprevailingtimetableinphysicalmode.\n12096\nAdditionalDean(Academics),ITER\nAdditiona Doan(Academics)\nITER,SIKSHA'O'ANUSANDHAN\nDeemedthUniversityOdisha\n44% +\nK"
+    },
+    {
+      "image": "image-5f25da0c.jpg",
+      "sha256": "8625a45d886cace8b338266b69dbf9d21f1502aa0b3b666239b338181c29f8de",
+      "byte_size": 257816,
+      "capture": "full",
+      "ref": "SOA/ITER/2026/4279",
+      "date": "2026-10-16",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9633,
+      "line_count": 115,
+      "text": "11:05\n回\n5G+\n79%\nSOA -ITER - 2..\nsoadu.app.box.com\nRef:SOA/ITER/2026/4279\nDate:16/10/2026\nITER|SIKSHA‘O'ANUSANDHAN\nA Deemed to be University re-accreditedwith°A++’grade byNAAC\nPROGRAMMEFORB.TECH.1STSEMESTER\nMID-SEMESTEREXAMINATION,OCTOBER-2026\nDate of Exam.\nSubject\nBranch\nCode\nGP\nSubjects\nCE\nCVL1213\n5\nCivil EngineeringDesignWorkshop\nCSE,CSIT\nCSE1002\n28.10.2026\n6\nDiscreteMathematics\n(Wednesday)\nCSE(AIML),CSE(CYSC),\nCSE1401\n1\nApplied Computational Thinking\n9.00AM-11.00AM\nCSE(DASC),CSE(IOT)\nEE,EEE,ECE\nEET1707\n5\nAnalog CircuitsWorkshop\nME\nMEL1621\n5\nEngineering DesignWorkshop\n29.10.2026\nCE,CSE,CSIT,CSE(AIML),\n(Thursday)\nCSE(DASC),CSE(IOT),\nCSE1001\nIntroductiontoComputerProgramming\n9.00AM-11.00AM\nCSE(CYSC）,EE,EEE,ECE,ME\nCE,CSE,CSIT,EE,EEE,ECE,\n30.10.2026\nME\nMTH1101\n6\nCalculus-A\n(Friday)\n9.00AM-11.00AM\nCSE(AIML),CSE(DASC),\nMTH1341\n6\nMathematics of Machine Learning A\nCSE(IOT),CSE(CYSC)\n31.10.2026\nCE,CSE,CSIT,CSE(AIML),\n(Saturday)\nCSE(DASC),CSE(IOT),\nPHY1001\nUniversity Physics:Mechanics\n9.00AM-11.00AM\nCSE(CYSC),EE,EEE,ECE,ME\n02.11.2026\nCE,CSE,CSIT,CSE(AIML),\n(Monday)\nCSE(DASC),CSE(IOT),\nHSS1972\n6\nUniversal Human Values\n9.00AM-11.00AM\nCSE(CYSC),EE,EEE,ECE,ME\nCE\nGEN1142\n5\nTraditionalWorkshopTechniques\n03.11.2026\nCSE(AIML),CSE(DASC),\nGEN1151\nIntroductory DatabaseProgramming\nCSE(IOT),CSE(CYSC)\n5\nTechniques\n(Tuesday)\n9.00AM-11.00AM\nCSE,ME,CSIT\nGEN1140\n5\nDigitalFabrication Techniques\nEE,EEE,ECE\nGEN1152\n5\nSimulation Driven Electronics Design\n04.11.2026\nCE,CSE,CSIT,CSE(AIML),\n(Wednesday)\nCSE(DASC),CSE(IOT),\nGET1001\n6\nIntroductory Problem Solving-1\n9.00AM-11.00AM\nCSE(CYSC）,EE,EEE,ECE,ME\nACADEMICS\nITER(SOA)\nTER,SIKSHAO'ANUSANDHAN\nDeemerieLniverstyOdishe\nSiksha‘OAnusandhan,Khandagiri,Bhubaneswar,Odisha,751030(www.soa.ac.in)"
+    },
+    {
+      "image": "image-6b42a482.jpg",
+      "sha256": "43ccd73991d4c1d30ad2acb7d4f8985b647a1f6ee833094567aad00a9c16e065",
+      "byte_size": 137155,
+      "capture": "full",
+      "ref": "ITER/2026/4405",
+      "date": "2026-10-27",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9616,
+      "line_count": 22,
+      "text": "11:04\n@5G+\n79%\nSOA -ITER - 2...\nsoadu.app.box.com\nRef.:ITER/2026/4405\nDate:27/10/2026\nITER|SIKSHA‘O'ANUSANDHAN\nA Deemed to beUniversityre-accreditedwith°A++’grade byNAAC\nNOTICEREGARDINGSUSPENSIONOF\nACADEMICACTIVITY\nInviewofprevailingcyclonicconditions,all academic activity scheduledfor\nthe 27hof October(after 12.00NOON)and the 28thof October shall remain\nsuspendeduntil furthernotice.Regular activitywill resumefrom29thOctober as\nusual.Further,arevised schedule for the affectedportion ofMid-Semester\nExaminationwill becommunicatedatalaterdate.\nDEAN (ITER)\nDEAN\nFacultyofEngg.&Tech.TER\nSIKSHA'O'ANUSANDHAN\n(Deemed to be University)\n44% +"
+    },
+    {
+      "image": "image-6e809b8e.jpg",
+      "sha256": "7f125a25b2cd518d629e8adf1af078a081d92968eda3b83564a662cf131eefb3",
+      "byte_size": 115800,
+      "capture": "partial",
+      "ref": null,
+      "date": null,
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9779,
+      "line_count": 77,
+      "text": "PROGRAMMEFORB.TECH.1sYEAR(Non-Promotional&LatePromoted\nMID-SEM.EXAMINATION,APRIL2026\nTIMEOFEXAMINATION:9:00AM-11:00AM\nTIMEOFEXAMINATION:4:00PM-6:00PM\nDATEOF\nG.P\nSUBJECT\nBRANCH\nG.P\nSUBJECT\nBRANCH\nCODE\nSUBJECTS\nCODE\nSUBJECTS\nEXAM.\nCSE1001\nIntroduction toComputer\nCSE,CSE(CS)\n1\nProgramming\nCSE,EE\n6\nHSS1972\nUniversal HumanValues\n29.04.2026\n6\nHSS1021\nPrinciplesofMicroeconomics\nCSE,CSE\nCSE,CSIT\n6\nMTH1101\nCalculusA\n(Wednesday)\n(DS)\nCE,CSE(DS),\n一\nCSE2001\nDataStructure andAlgorithms\nECE\n5\nEET1200\nLogicDesignWorkshop\nCSIT,EE\n1\nPHY1001\nUniversityPhysics:Mechanics\n6\nAMC1001\nConceptsofIndianKnowledge\nCSE\nCSE,CSE(DS)\n30.04.2026\nSystem\n(Thursday)\nElectrical and Electronics\nCSE(DS)\n1\nCSE1402\nPracticalDiscreteMathematics\nECE\n5\nEET1100\nWorkshop\n01.05.2026\nCE,CSE(DS),\nUniversityPhysics:Electricity\n6\nHSS1952\nIntroductoryTechnicalWriting\nCSE,CSE(DS)\n1\nPHY2001\n(Friday)\nEE\nandMagnetism"
+    },
+    {
+      "image": "image-7d05890c.jpg",
+      "sha256": "fc554f13590c84ccb1a6882f026729a1c53af167da79304eed5879f3d3e14678",
+      "byte_size": 26349,
+      "capture": "partial",
+      "ref": null,
+      "date": null,
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9618,
+      "line_count": 4,
+      "text": "NOTICEREGARDINGDATECHANGE\nAsnotifiedbyCentral Government throughPIBdated22ndMay\n2026,ITER shallremain closedon28May,2026onaccountof\nId-ul-Zuha（Bakrid)(in placeof27hMay.2026)."
+    },
+    {
+      "image": "image-87f7f359.jpg",
+      "sha256": "4a97b4c76c6ff16020c101c17d612c3086da5b0c0c277c3c2e63b997014a0516",
+      "byte_size": 76191,
+      "capture": "partial",
+      "ref": null,
+      "date": null,
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9662,
+      "line_count": 17,
+      "text": "DiwaliCelebrationbyBoarders-HAPPYDIWALI2026\nAll theboardersofCampus-1Hostelsareherebyinformedtoadheretothefollowing\nguidelinesforthesafeandpeaceful celebrationofDiwali2026:\n1.\nBlastingorpositioningofcrackersinsideoroutsidethehostelpremisesisstrictly\nprohibited.\n2.\nStudentsarenotallowedtodecoratewithelectricallightsoranyotherlighting\narrangementsontheirownwithinthehostelpremises.\n3.\nNoboardershallbeallowed toleave thecampusmaingateafter6:00PM.\n4.\nAnyviolationoftheaboveinstructionswill attractafinancialpenaltyandmaylead\ntoexpulsionfromthehostel.\n5.\nHostelofficialsareinstructed toremainpresentinthehostelandensureasmoothand\ndisciplinedcelebrationofDiwali."
+    },
+    {
+      "image": "image-887214c7.jpg",
+      "sha256": "ac4fafbedb5e87a71415b3497bce23bc9d2c4779cb8fec46476f836ce478276f",
+      "byte_size": 78414,
+      "capture": "partial",
+      "ref": "Estt./Regr./14959/SOA",
+      "date": null,
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9748,
+      "line_count": 11,
+      "text": "NOTICE\nNo.(Estt.)/Regr./14959/S0A\nDatedthe7th0ctober,2026\nSub:SuspensionofRegular Classeson08.10.2026.\nManyPoliticalPartiesoftheStateofOdishahaveproposedtostageStatewide'Odisha\nBandh'on08.10.2026from06:00AMto06:00PM.\nItis,therefore,consideredthatalltheclassesshallremainsuspendedon08.10.2026\ntoavoidprobableuntowardincidents.\nHowever,Siksha‘O'Anusandhan &itsconstituentinstitutionsincludingHospitals\nshall functionasusual.All thesupportingagenciesattached totheHospitalsshall\noperatetoensuremaintenanceofessentialserviceswithoutanydisruption."
+    },
+    {
+      "image": "image-8dd8b3e2.jpg",
+      "sha256": "f9ea4d05225711d17573c0d92daea2ea5a35ed70c18daa9c9693995ee40df6d4",
+      "byte_size": 178172,
+      "capture": "full",
+      "ref": "SOA/ITER/2026/4449",
+      "date": "2026-10-28",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9662,
+      "line_count": 47,
+      "text": "11:04\n@5G+\n79%\nSOA -ITER - 2...\nsoadu.app.box.com\nRef.:SOA/ITER/2026/4449\nDate:28/10/2026\nITER|SIKSHA‘O'ANUSANDHAN\nA Deemed tobeUniversityre-accreditedwith‘A++'grade byNAAC\nNOTICEREGARDINGSHIFTINGOFAFFECTEDPORTIONOF\nMID-SEMESTEREXAMINATION\nProgram\nPreviousDate&Time\nRevisedDate&Time\nB.Tech.,BCA,MCA&M.Tech.\n28.10.2026(Wednesday)\n05.11.2026 (Thursday)\n1sSemester\n9.00AM-11.00AM\n9.00AM-11.00AM\n27.10.2026 (Tuesday)\n05.11.2026 (Thursday)\n12.00NOON-2.00PM\n12.00 NOON-2.00PM\nB.Tech.&BCA5hSemester\n28.10.2026(Wednesday)\n06.11.2026 (Friday)\n12.00 NOON-2.00 PM\n9.00AM-11.00AM\n27.10.2026 (Tuesday)\n05.11.2026 (Thursday)\n3.00PM-5.00PM\n3.00PM-5.00PM\nB.Tech.7 Semester\n28.10.2026(Wednesday)\n06.11.2026 (Friday)\n3.00PM-5.00 PM\n12.00NOON-2.00PM\n1002\nADDL.DEAN\n(ACADEMICS)\nITER (SOA)\nAdditional Dean(Acauemic\nITER,SIKSHAOANUSANDHA\nDeemedtobeUniversity,Odisha\nSiksha°O'Anusandhan,Khandagiri,Bhubaneswar,Odisha,751030 (www.soa.ac.in)\n44% +"
+    },
+    {
+      "image": "image-e0efe39c.jpg",
+      "sha256": "72df86b03cc37fec5977feff74df2a19e48def867ccfdd1f4aa7b3c4199f2d25",
+      "byte_size": 137095,
+      "capture": "full",
+      "ref": "SOA/ITER/2026/3188",
+      "date": "2026-08-31",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9425,
+      "line_count": 21,
+      "text": "11:05\n@5G+\n79%\nSOA -ITER - 2...\nsoadu.app.box.com\nRef.:SOA/ITER/2026/3188\nDate:31/08/2026\nITER|SIKSHA'O'ANUSANDHAN\nA Deemed tobeUniversity re-accreditedwith°A++’grade by NAAC\nNOTICEREGARDINGSUMMERQUARTEREND-SEMESTEREXAMINATION\nFORNON-PROMOTIONALANDLATEPROMOTEDSTUDENTS\nSummer quarterEnd-SemesterExaminationforB.Tech.,BCA,andMCA\nNon-PromotionalandLatePromotedstudentswillcommencefrom7th\nSeptember2026.The examinationscheduleis attachedherewith.\n3108/026\nADDL.DEAN\nACADEMICS\nAddionTER(SOemics)\nITER,SIKSHAOANUSANDHAN\nDeemedtobeUniversityOdisha\nSikshaO'Anusandhan,Khandagiri,Bhubaneswar,Odisha,751030(www.soa.ac.in)"
+    },
+    {
+      "image": "image-fe6e9a60.jpg",
+      "sha256": "6183f50d56c336e2352bb966302d5ed6e3d3f6ff34a6a021a44715cec28391a3",
+      "byte_size": 203124,
+      "capture": "full",
+      "ref": "SOA/ITER/2026/257",
+      "date": "2026-10-15",
+      "ocr_engine": "rapidocr-onnxruntime 1.4.4",
+      "ocr_mean_confidence": 0.9327,
+      "line_count": 27,
+      "text": "11:05\n@5G+\n79%\nSOA -ITER - 2...\nsoadu.app.box.com\nITER|SIKSHA‘O'ANUSANDHAN\nNoticeRegardingIDCardsfor2026AdmissionBatch\nRef:SOA/ITER/2026/257\nDate:15/10/2026\nDistribution of TemporaryIDcardsforStudentsof2026Admission Batchhasbegun.\nStudentsof2026AdmissionBatch have timetill the endof theOddSemestertoup-\ndateanyinformationontheirIDcard.ForchangestotheinformationontheirID card,\nstudentswill needtocontacttheChiefCoordinatorof studentsectionatITER,ideally\nbeforetheendofregularclassesforthiscalendaryear.\nPermanentStudentIDCardswillbe distributedfromnext/EvenSemester.Further\nchangeswillnotbe allowed once permanent IDcardsareissued.\nAdditionalDean(StudentAffair),ITER\nProf.(O) Renu Sharma\nSMEEE,MIET,LMIE(Inda),LMISTELMISSE\nAdcl Dean StudentAffairs\nInstitute of Technical Education&Research\n(Facility of Engineering&Technology)\nSiksha'O'Anusandhan\n(Deemed to be University)\nBhubaneswar-751030,Odisha,lndia\n45% +\nK"
+    }
+  ]
+}

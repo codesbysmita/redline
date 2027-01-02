@@ -180,3 +180,14 @@ def test_manifest_carries_provenance_for_every_notice(tmp_path):
     assert second["retrieval"]["sha256"] == hashlib.sha256(pdf).hexdigest()
     assert second["retrieval"]["page_count"] == 1
     assert third["retrieval"]["status"] == "no_document"
+
+
+def test_captures_read_refs_and_dates_with_rules_only():
+    from app.captures import read_date, read_ref
+
+    assert read_ref("Ref.:SOA/ITER/2026/3188 Date:31/08/2026") == "SOA/ITER/2026/3188"
+    assert read_ref("Ref:ITER/2026/3875") == "ITER/2026/3875"
+    assert read_ref("Notice No.(Estt.)/Regr./14959/S0A") == "Estt./Regr./14959/SOA"
+    assert read_ref("no reference printed here") is None
+    assert read_date("Date: 31/08/2026") == "2026-08-31"
+    assert read_date("Dated the 7th October, 2026") is None

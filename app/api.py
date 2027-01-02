@@ -21,6 +21,7 @@ from .config import Settings
 from .db import make_engine, make_session_factory
 from .diff import diff_blocks
 from .extract import Block, extract_blocks, page_count
+from .ocr import extract_blocks_from_image, is_image
 from .models import Base, DocumentVersion, Notice, VersionBlock
 from .schemas import BlockOut, DiffOut, NoticeCreate, NoticeOut, VersionOut
 from .storage import ContentAddressedStore
@@ -36,6 +37,9 @@ def _version_out(version: DocumentVersion) -> VersionOut:
         byte_size=version.byte_size,
         page_count=version.page_count,
         block_count=len(version.blocks),
+        text_source=version.text_source,
+        ocr_mean_confidence=version.ocr_mean_confidence,
+        capture=version.capture,
         created_at=version.created_at,
     )
 
@@ -140,6 +144,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     async def add_version(
         notice_id: int,
         file: UploadFile = File(...),
+        capture: str = Query("full", pattern="^(full|partial)$"),
         session: Session = Depends(get_session),
     ) -> VersionOut:
         notice = load_notice(session, notice_id)
@@ -179,11 +184,24 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 },
             )
 
+        # A screenshot and a PDF are both a version of the notice; they differ
+        # only in where the text came from, which the version records.
+        text_source = "pdf"
+        confidence: float | None = None
         try:
-            blocks = extract_blocks(data)
-            pages = page_count(data)
-        except (fitz.FileDataError, RuntimeError) as exc:
-            raise HTTPException(status_code=422, detail=f"not a readable pdf: {exc}") from exc
+            if is_image(data):
+                ocr = extract_blocks_from_image(data)
+                blocks = ocr.blocks
+                pages = 1
+                text_source = "ocr"
+                confidence = ocr.mean_confidence
+            else:
+                blocks = extract_blocks(data)
+                pages = page_count(data)
+        except (fitz.FileDataError, RuntimeError, ValueError) as exc:
+            raise HTTPException(
+                status_code=422, detail=f"not a readable pdf or image: {exc}"
+            ) from exc
 
         relative = store.put(data)[1]
         version = DocumentVersion(
@@ -195,6 +213,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             byte_size=len(data),
             page_count=pages,
             storage_path=relative,
+            text_source=text_source,
+            ocr_mean_confidence=confidence,
+            capture=capture,
         )
         version.blocks = [
             VersionBlock(page=b.page, index=b.index, text=b.text) for b in blocks
@@ -252,6 +273,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         old_blocks = [Block(page=b.page, index=b.index, text=b.text) for b in old.blocks]
         new_blocks = [Block(page=b.page, index=b.index, text=b.text) for b in new.blocks]
         result = diff_blocks(old_blocks, new_blocks)
+        partial = "partial" in (old.capture, new.capture)
         return DiffOut(
             notice_id=notice_id,
             from_version=from_version,
@@ -263,6 +285,13 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             added=result.added,
             removed=result.removed,
             changed=result.changed,
+            partial_capture=partial,
+            note=(
+                "one side is a partial capture: a removal at the edge of the image may be "
+                "cropping rather than a change in the notice"
+                if partial
+                else None
+            ),
             changes=[c.__dict__ for c in result.changes],
         )
 
