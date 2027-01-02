@@ -1,0 +1,491 @@
+{
+  "source": "ITER student notifications, SOA University",
+  "listing_url": "https://www.soa.ac.in/iter-student-notice",
+  "generated_at": "2027-01-02T02:52:34+00:00",
+  "notice_count": 30,
+  "status_counts": {
+    "blocked_direct_links": 30
+  },
+  "notices": [
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2024/1/13/notice-regarding-class-suspension-for-7th-semester-btech-students",
+      "title": "Notice regarding class suspension for 7th Semester B.Tech. Students",
+      "published": "2024-01-13",
+      "document_url": "https://soadu.box.com/s/0jawct3miu7fuuld4jcj3vewe735tvoa",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2024/1/1/notice-for-resumption-of-regular-classes",
+      "title": "Notice for resumption of regular classes",
+      "published": "2024-01-01",
+      "document_url": "https://soadu.box.com/s/4qr9snqjb175p34jv1gwai6zdqxmudcl",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/12/19/notice-for-suspension-of-classes",
+      "title": "Notice for suspension of classes",
+      "published": "2023-12-19",
+      "document_url": "https://soadu.box.com/s/h35to9l8vlh7v8i7dhkdyzy6jgy1cspw",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/12/15/notice-for-resumption-of-regular-classes",
+      "title": "Notice for resumption of regular classes",
+      "published": "2023-12-15",
+      "document_url": "https://soadu.box.com/s/6gx6srqyun6egg4hhjid54j25ub6p1ny",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/10/30/notice-regarding-commencement-of-classes-for-btech-and-bca-not-promotional-and-late-promoted-students",
+      "title": "Notice regarding commencement of classes for B.Tech. and BCA Not Promotional and Late Promoted Students",
+      "published": "2023-10-30",
+      "document_url": "https://soadu.box.com/s/fi4rjt1qj0ac9iv18lllswfwu7w4gn71",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/10/16/notice-regarding-class-suspension",
+      "title": "Notice regarding class suspension",
+      "published": "2023-10-16",
+      "document_url": "https://soadu.box.com/s/h97rv73tf8hk453qobip1qd0fp884h9t",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/9/7/notice-regarding-commencement-of-3rd-semester-btechbca-mca-msc-amp-mtech-classes",
+      "title": "Notice regarding commencement of 3rd Semester B.TECH..BCA, MCA, M.Sc. & M.TECH. Classes",
+      "published": "2023-09-07",
+      "document_url": "https://soadu.box.com/s/5rjtsc7o9bf70fxjllmpsdqmrcf5yvwj",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/8/26/notice-regarding-commencement-of-5th-semester-btech-and-bca-classes-gghbz",
+      "title": "Notice regarding commencement of 7th Semester B.Tech. classes",
+      "published": "2023-08-26",
+      "document_url": "https://soadu.box.com/s/1ltdwq8doxnz8ck0wht2tvq8jt1eh5k7",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca-yp7c6-jl78g-49pdw-ehg93",
+      "title": "Notice regarding Summer Quarter classes of 1st Year BCA and MCA Students",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/trzza56ey4bzvowc1y46ynuxpu07jm0p",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca-yp7c6-jl78g-49pdw",
+      "title": "Notice regarding Summer Quarter classes of 1st Year B.Tech. Students",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/c2yjvog3mce4lecxhuhps7r6knzd7nnq",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/8/26/notice-regarding-commencement-of-5th-semester-btech-and-bca-classes",
+      "title": "Notice regarding commencement of 5th Semester B.Tech. and BCA classes",
+      "published": "2023-08-26",
+      "document_url": "https://soadu.box.com/s/tlrzpmygmwsc0p0r2g9cwpqw9jdrwhww",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca-yp7c6-3y4ap",
+      "title": "Notice regarding Summer Quarter classes of 3rd Year B.Tech. Students",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/yyumvdywt96tx6x8ejkloiuqx726lcha",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca-yp7c6-jl78g",
+      "title": "Notice regarding Summer Quarter classes of 2nd Year BCA Students",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/zgrk2wg3tamy1lzl9qid7nldm2yv268d",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca-yp7c6",
+      "title": "Notice regarding Summer Quarter classes of 2nd Year B.Tech. Students",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/dl5u2twchtf3q7hknmdsy4wgwsad8izc",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/5/24/notice-regarding-pre-placement-assessment-cak76",
+      "title": "Revised Notice regarding Pre-Placement Assessment",
+      "published": "2023-05-24",
+      "document_url": "https://soadu.box.com/s/hb641l9hqm0onghsb19xrumjbl7mwd0v",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/7/25/notice-regarding-summer-quarter-classes-of-4th-year-btech-3rd-year-bca-and-2nd-year-mca",
+      "title": "Notice regarding Summer Quarter classes of 4th Year B.Tech., 3rd Year BCA and 2nd Year MCA",
+      "published": "2023-07-25",
+      "document_url": "https://soadu.box.com/s/f3cxjc0w4k87xntjyszic0sxhb3fqrcv",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/27/iter-23-1649-2n339",
+      "title": "Notice regarding disruption of transport dependent activities",
+      "published": "2023-06-27",
+      "document_url": "https://soadu.box.com/s/1f3iic84z2uy576z7ceo21dc3kiye6lr",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/27/iter-23-1649",
+      "title": "Notice regarding Preparatory Break for 2nd Semester Students",
+      "published": "2023-06-27",
+      "document_url": "https://soadu.box.com/s/wwc6hrm4n8niizxxwqv17rxiadk36fe2",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/12/iter-notice-1547",
+      "title": "Notice regarding Class Timing",
+      "published": "2023-06-12",
+      "document_url": "https://soadu.box.com/s/9s4l0c5fz1063zpk7f1f8y9594xnzbrq",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/5/iter-notice-1487-ds8yw-rsnlz",
+      "title": "Notice regarding Preparatory Break for 4th Semester Students",
+      "published": "2023-06-05",
+      "document_url": "https://soadu.box.com/s/55g5wcwrul693jzm6wri2d104yfb0qu4",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/5/iter-notice-1487-ds8yw",
+      "title": "Notice regarding Preparatory Break for 6th Semester Students",
+      "published": "2023-06-05",
+      "document_url": "https://soadu.box.com/s/lhd77bw6nhggvc0pjuyr2hs25aeh3a0l",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/6/5/iter-notice-1487",
+      "title": "Notice regarding observance of 'Moment of Silence\"",
+      "published": "2023-06-05",
+      "document_url": "https://soadu.box.com/s/qlpujtafcqcgycaa20cci7xvwwhi5k08",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/5/24/notice-regarding-pre-placement-assessment",
+      "title": "Notice regarding Pre-Placement Assessment",
+      "published": "2023-05-24",
+      "document_url": "https://soadu.box.com/s/9yfa8gdjin88kfzzpc81br8c6bsuti31",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/5/23/notice-for-morning-classes",
+      "title": "Notice for Morning Classes",
+      "published": "2023-05-23",
+      "document_url": "https://soadu.box.com/s/y1dgqu9reg4g977j7dq2q37eidgtdod8",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/5/19/conduction-of-symposium-2023",
+      "title": "Conduction of Symposium 2023",
+      "published": "2023-05-19",
+      "document_url": "https://soadu.box.com/s/e5ou2kcvcueh0bhdtxu3bgh0jvqgsrws",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2023/5/15/notice-for-symposium",
+      "title": "Notice for Symposium",
+      "published": "2023-05-15",
+      "document_url": "https://soadu.box.com/s/1ghzw2tfmketd9df7vpzxz5ijd7xaap7",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2022/8/17/commencement-of-classes-for-btech-5th-semester-students-k7fdm-b842j-gswjx-jtze9",
+      "title": "Commencement of Classes for B.Tech. and BCA Late Promoted and Non Promoted Students",
+      "published": "2022-08-17",
+      "document_url": "https://soadu.box.com/s/2aupbofzt7zwvafkwwxldbi7lm01n9gk",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2022/8/17/commencement-of-classes-for-btech-5th-semester-students-k7fdm-b842j-gswjx",
+      "title": "Commencement of Classes for B.Tech. 2nd Semester Students",
+      "published": "2022-08-17",
+      "document_url": "https://soadu.box.com/s/dz0un9xn6ikzv825524xreyzixt46y5c",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2022/8/17/commencement-of-classes-for-btech-5th-semester-students-k7fdm-mp4t7-pgk7m-8g2kj",
+      "title": "Commencement of Classes for 2ndSemester BCA, MCA, M.Sc. and M.Tech Students",
+      "published": "2022-08-17",
+      "document_url": "https://soadu.box.com/s/930pbcr57aeu77zz341vu4ocvttsf52s",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    },
+    {
+      "notice_url": "https://www.soa.ac.in/iter-student-notice/2022/8/17/commencement-of-classes-for-btech-5th-semester-students-k7fdm-b842j-my8a5",
+      "title": "Commencement of Classes for B.Tech. 8th Semester Students",
+      "published": "2022-08-17",
+      "document_url": "https://soadu.box.com/s/eo152yn4so2jo6ixwqwfx6z06vvqxbfe",
+      "document_kind": "box",
+      "retrieval": {
+        "status": "blocked_direct_links",
+        "http_status": 403,
+        "sha256": null,
+        "byte_size": null,
+        "page_count": null,
+        "text_blocks": null,
+        "note": "the college's Box account refuses direct downloads; the document needs a browser session"
+      }
+    }
+  ]
+}

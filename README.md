@@ -76,8 +76,21 @@ app/storage.py   content-addressed file store
 app/extract.py   deterministic block extraction from a PDF
 app/diff.py      deterministic block diff
 app/main.py      the HTTP API
+app/corpus.py    notice discovery, and the provenance manifest for the corpus
 tests/           ingest and diff tests, with PDFs generated per test
 ```
+
+## The corpus
+
+`corpus/manifest.json` records the real notices this is built against: the notice
+URL, its title, the date the college filed it, the document URL, and what came
+back when the document was fetched. `python -m app.corpus` rebuilds it.
+
+The first run found 30 notices and a hard fact: every document is a Box share
+link, and the college's Box account refuses direct downloads, so the manifest
+says `blocked_direct_links` for all 30 instead of inventing a hash. Retrieving
+those bytes is the next piece of work; the manifest already carries the URL and
+date each version will hang off. See `corpus/README.md`.
 
 ## Next
 
